@@ -4,7 +4,9 @@
 
 I'm **Turuu**, a student learning to build games and websites. The first time we meet, you'll get about three words out of me. Once we're friends, good luck finding the mute button.
 
-DaniDev is the reason I want to make games solo. Give me a weird idea and I'll obsess over it for days. Give me a task I hate and I'll spend those same days learning **workflow automation** to make it disappear.
+**DaniDev is my GOAT. 🐐** He’s the reason I want to make games solo.
+
+Give me a weird idea and I'll obsess over it for days. Give me a task I hate and I'll spend those same days learning **workflow automation** to make it disappear.
 
 I do **3D design and animation in Blender**, then edit the footage myself. My favorite part of video editing is cutting three hours of work down to six seconds and watching those six seconds on repeat.
 
