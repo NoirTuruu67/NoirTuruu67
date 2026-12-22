@@ -6,6 +6,8 @@ I'm **Turuu**, a student learning to build games and websites. The first time we
 
 DaniDev is the reason I want to make games solo. Give me a weird idea and I'll obsess over it for days. Give me a task I hate and I'll spend those same days learning **workflow automation** to make it disappear.
 
+I do **3D design and animation in Blender**, then edit the footage myself. My favorite part of video editing is cutting three hours of work down to six seconds and watching those six seconds on repeat.
+
 ### 02　/　Playable build
 
 **[RAGEBAITING LHMA](https://noirturuu67.github.io/ragebaiting-lhma-play/)**　·　[Repository](https://github.com/NoirTuruu67/ragebaiting-lhma-play)
@@ -13,6 +15,8 @@ DaniDev is the reason I want to make games solo. Give me a weird idea and I'll o
 You're a mosquito. Steal blood, dodge a slap, get out through the window. The more you drink, the harder it gets to fly. Greed has a very short life expectancy.
 
 ### 03　/　Skill tree
+
+**Creative tools**　`Blender` `3D modeling` `Animation` `Video editing`
 
 **Learning**　`C++` `Java` `C#` `HTML` `CSS` `JavaScript` `TypeScript`
 
